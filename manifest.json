@@ -1,0 +1,17 @@
+{
+  "name": "QuantumCalc",
+  "short_name": "QuantumCalc",
+  "start_url": "./calci.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#00f2fe",
+  "description": "A premium, sleek, and highly functional scientific calculator.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
